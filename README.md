@@ -1,6 +1,6 @@
 # Hi, I'm Nakidi Rahul 👋
 
-**Data Analyst** · 2026 B.Tech Computer Science, KL University Hyderabad (GPA 9.58/10) · Hyderabad / Remote
+**Data Analyst** · 2026 B.Tech Computer Science, KL University Hyderabad (GPA 9.61/10) · Hyderabad / Remote
 
 I turn raw data into business decisions with **SQL, Python, Excel and Power BI** — cleaning messy real-world data, querying it, and building dashboards that answer a business question, not just show charts.
 
