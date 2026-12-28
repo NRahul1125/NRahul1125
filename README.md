@@ -25,3 +25,6 @@ End-to-end analysis of **96,470 delivered orders (R$13.22M revenue)** across 9 t
 
 ### [T2C — Timetable to Calendar](https://github.com/NRahul1125/t2c) · [Live app](https://t2c-lucky-bd1e.vercel.app)
 AI web app that reads a timetable photo/PDF (Google Gemini, Vercel serverless) and creates calendar reminders — classes recur with a 15-minute reminder, exams get 1 day, meetings 10 minutes.
+
+### [QuikDarshan — Temple Ticket Booking](https://github.com/NRahul1125/quikdarshan-app) · [Live app](https://quikdarshan.onrender.com)
+Django e-commerce app to browse temples, add darshan/pooja tickets to cart, check out and track orders, with signup/login and admin panel.
